@@ -1,0 +1,221 @@
+{
+  "run_date": "2026-12-01",
+  "window": [
+    "2026-10-17",
+    "2026-12-01"
+  ],
+  "retrieval": "web-assisted discovery and publisher reading; Python retrieval was not executed",
+  "validation": "DOI/title/journal/date checked with Crossref REST using Python; not a new Python retrieval run",
+  "bounded_search": true,
+  "search_coverage": "Targeted IEEE/Elsevier and broader journal searches across configured topics; not a systematic or exhaustive review.",
+  "prior_output": {
+    "open_pr": 12,
+    "source": "reports/2026-11-01.handoff.json",
+    "action": "Inspected and reserved its five DOI candidates; historical validation output excluded."
+  },
+  "peer_review_policy_url": "https://www.mdpi.com/editorial_process",
+  "peer_review_evidence": "Published journal research articles under publisher policy requiring peer review; individual confidential review reports not inspected.",
+  "papers": [
+    {
+      "doi": "10.3390/en19215252",
+      "title": "Reactive Power Optimization for Distribution Networks Based on Parameter-Adaptive Reinforcement Learning",
+      "journal": "Energies",
+      "publication_date": "2026-11-03",
+      "volume": 19,
+      "issue": 21,
+      "article": "5252",
+      "source_url": "https://www.mdpi.com/1996-1073/19/21/5252",
+      "authors": [
+        "Zikang Ding",
+        "Ciwei Gao",
+        "Hao Ming"
+      ],
+      "keywords": [
+        "PowerSystems",
+        "ArtificialIntelligence",
+        "ReinforcementLearning",
+        "VoltageControl",
+        "ConverterControl"
+      ],
+      "topic": "converter-control",
+      "evidence_locations": [
+        "Abstract",
+        "Section 3.2–3.3: controller and learning",
+        "Section 4.1: feeders and synthetic profiles",
+        "Section 4.4, Table 4: fixed-parameter comparison",
+        "Section 4.8: limitations"
+      ],
+      "limitations": [
+        "Synthetic profiles; fixed IEEE benchmark topologies; no field validation",
+        "Voltage limits not guaranteed; local stability condition not globally established",
+        "Multi-agent baseline tuning and prior information differ; no attribution of ranking to learning algorithm alone"
+      ],
+      "hashtags": [
+        "#PowerSystems",
+        "#ArtificialIntelligence",
+        "#ReinforcementLearning",
+        "#VoltageControl",
+        "#ConverterControl"
+      ],
+      "online_first_date": "2026-11-03",
+      "issue_date": null,
+      "issue_date_note": "Volume and issue verified; no separate print/issue publication date established.",
+      "publication_status": "published journal article, version of record",
+      "source_version": "Publisher HTML version of record; original version in publisher history",
+      "reading_status": "publisher_full_text_selected_method_results_and_limitations_sections",
+      "read_date": "2026-12-01",
+      "doi_validation": {
+        "source": "Crossref REST /works/10.3390/en19215252",
+        "matching_title_journal_type": true,
+        "published_online": "2026-11-03",
+        "update_to": null,
+        "relation": {}
+      },
+      "status_check": {
+        "publisher_history_url": "https://www.mdpi.com/1996-1073/19/21/5252/notes",
+        "correction_or_retraction_notice_observed": false,
+        "scope": "Publisher article/history and targeted search checked; absence of a notice is not independent validity certification."
+      }
+    },
+    {
+      "doi": "10.3390/electronics15235503",
+      "title": "An Interpretable Multiscale Dynamic Graph Framework for Multi-Zone Electricity Load Forecasting with Calibrated Prediction Intervals",
+      "journal": "Electronics",
+      "publication_date": "2026-11-25",
+      "volume": 15,
+      "issue": 23,
+      "article": "5503",
+      "source_url": "https://www.mdpi.com/2079-9292/15/23/5503",
+      "authors": [
+        "Yilin Zhou",
+        "Puyang Ma"
+      ],
+      "keywords": [
+        "PowerSystems",
+        "ArtificialIntelligence",
+        "LoadForecasting",
+        "GraphNeuralNetworks",
+        "ProbabilisticForecasting"
+      ],
+      "topic": "load-forecasting",
+      "evidence_locations": [
+        "Sections 1.3 and 2: forecasting architecture",
+        "Section 3.1: chronological data split",
+        "Section 3.2: baseline tuning and fixed training seed",
+        "Section 3.3, Table 4: point forecasts",
+        "Section 4.1: model confidence set",
+        "Section 6: limitations"
+      ],
+      "limitations": [
+        "One city, three zones, one year; fixed training seed",
+        "Interval calibration may drift after distribution shift",
+        "No dispatch-cost or field-control validation; feature attribution is not causality"
+      ],
+      "hashtags": [
+        "#PowerSystems",
+        "#ArtificialIntelligence",
+        "#LoadForecasting",
+        "#GraphNeuralNetworks",
+        "#ProbabilisticForecasting"
+      ],
+      "online_first_date": "2026-11-25",
+      "issue_date": null,
+      "issue_date_note": "Volume and issue verified; no separate print/issue publication date established.",
+      "publication_status": "published journal article, version of record",
+      "source_version": "Publisher HTML version of record; original version in publisher history",
+      "reading_status": "publisher_full_text_selected_method_results_and_limitations_sections",
+      "read_date": "2026-12-01",
+      "doi_validation": {
+        "source": "Crossref REST /works/10.3390/electronics15235503",
+        "matching_title_journal_type": true,
+        "published_online": "2026-11-25",
+        "update_to": null,
+        "relation": {}
+      },
+      "status_check": {
+        "publisher_history_url": "https://www.mdpi.com/2079-9292/15/23/5503/notes",
+        "correction_or_retraction_notice_observed": false,
+        "scope": "Publisher article/history and targeted search checked; absence of a notice is not independent validity certification."
+      }
+    }
+  ],
+  "screening_audit": [
+    {
+      "doi": "10.3390/en19215252",
+      "decision": "reported",
+      "evidence": "distribution networks + reinforcement learning + inverter Volt–VAR parameters"
+    },
+    {
+      "doi": "10.3390/electronics15235503",
+      "decision": "reported",
+      "evidence": "distribution-zone load forecasting + deep learning + forecast topic"
+    },
+    {
+      "doi": "10.1016/j.apenergy.2026.129058",
+      "decision": "pending",
+      "reason": "Secondary discovery only; publisher date/status and full source not established."
+    },
+    {
+      "doi": "10.1109/tsg.2026.3744756",
+      "decision": "pending",
+      "reason": "Secondary title/date; insufficient primary abstract and publication evidence."
+    },
+    {
+      "doi": "10.1016/j.apenergy.2026.128319",
+      "decision": "pending",
+      "reason": "Publisher issue date 2026-11-15 is not verified online-first date; full source access HTTP 403."
+    },
+    {
+      "doi": "10.1016/j.engappai.2026.116099",
+      "decision": "pending",
+      "reason": "Publisher issue date 2026-11-01 does not establish online-first recency; full source HTTP 403."
+    },
+    {
+      "doi": "10.1016/j.rineng.2026.113110",
+      "decision": "not_reported",
+      "reason": "DLR physical thermal/GIS model; no explicit learning-method evidence in inspected highlights."
+    },
+    {
+      "doi": "10.1016/j.epsr.2026.113222",
+      "decision": "reserved_by_open_pr",
+      "reason": "Candidate already in open PR #12; not repeated or added to main seen state."
+    },
+    {
+      "doi": "10.1016/j.epsr.2026.113262",
+      "decision": "reserved_by_open_pr",
+      "reason": "Candidate already in open PR #12; not repeated or added to main seen state."
+    },
+    {
+      "doi": "10.1016/j.est.2026.123259",
+      "decision": "reserved_by_open_pr",
+      "reason": "Candidate already in open PR #12; not repeated or added to main seen state."
+    },
+    {
+      "doi": "10.1016/j.compeleceng.2026.111319",
+      "decision": "reserved_by_open_pr",
+      "reason": "Candidate already in open PR #12; not repeated or added to main seen state."
+    },
+    {
+      "doi": "10.1016/j.engappai.2026.115485",
+      "decision": "reserved_by_open_pr",
+      "reason": "Candidate already in open PR #12; not repeated or added to main seen state."
+    }
+  ],
+  "verification": {
+    "unit_tests": "15 passed: python -m unittest discover -s tests -v",
+    "compile_check": "passed: python -m compileall -q scripts tests",
+    "scientific_results_independently_reproduced": false
+  },
+  "dashboard_readiness": {
+    "distinct_editions_including_this_issue": 3,
+    "issue_dates": [
+      "2026-10-17",
+      "2026-11-01",
+      "2026-12-01"
+    ],
+    "distinct_reported_dois": 5,
+    "ready": false,
+    "reason": "Edition, duration and article thresholds not reached.",
+    "prior_notice_state": "not needed before threshold"
+  }
+}
