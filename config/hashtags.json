@@ -13,6 +13,10 @@
       "hashtag": "#ArtificialIntelligence"
     },
     {
+      "tag": "ConverterControl",
+      "hashtag": "#ConverterControl"
+    },
+    {
       "tag": "DayAheadForecasting",
       "hashtag": "#DayAheadForecasting"
     },
@@ -41,12 +45,24 @@
       "hashtag": "#PowerSystems"
     },
     {
+      "tag": "ProbabilisticForecasting",
+      "hashtag": "#ProbabilisticForecasting"
+    },
+    {
+      "tag": "ReinforcementLearning",
+      "hashtag": "#ReinforcementLearning"
+    },
+    {
       "tag": "ResidualLearning",
       "hashtag": "#ResidualLearning"
     },
     {
       "tag": "SpatiotemporalForecasting",
       "hashtag": "#SpatiotemporalForecasting"
+    },
+    {
+      "tag": "VoltageControl",
+      "hashtag": "#VoltageControl"
     },
     {
       "tag": "WeatherAdaptation",
