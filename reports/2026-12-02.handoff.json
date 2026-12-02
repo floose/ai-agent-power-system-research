@@ -1,0 +1,52 @@
+[
+  {
+    "doi": "10.1016/j.est.2026.123861",
+    "title": "Optimal sizing and deep reinforcement learning-based control of a battery energy storage system under renewable and load uncertainty in an isolated microgrid",
+    "journal": "Journal of Energy Storage",
+    "topics": [
+      "bess"
+    ],
+    "source_url": "https://doi.org/10.1016/j.est.2026.123861",
+    "state": "awaiting_source_reading"
+  },
+  {
+    "doi": "10.1016/j.cpes.2026.04.005",
+    "title": "Deep reinforcement learning-based current control of grid following inverters with digital real-time simulation",
+    "journal": "Cyber-Physical Energy Systems",
+    "topics": [
+      "converter-control"
+    ],
+    "source_url": "https://doi.org/10.1016/j.cpes.2026.04.005",
+    "state": "awaiting_source_reading"
+  },
+  {
+    "doi": "10.1016/j.enbuild.2026.118064",
+    "title": "DeMuNet: adaptive decomposition and multi-source learning neural network for electric household load forecasting",
+    "journal": "Energy and Buildings",
+    "topics": [
+      "load-forecasting"
+    ],
+    "source_url": "https://doi.org/10.1016/j.enbuild.2026.118064",
+    "state": "awaiting_source_reading"
+  },
+  {
+    "doi": "10.1016/j.ijhydene.2026.158029",
+    "title": "Reinforcement learning-enhanced three-layer hybrid BESS-hydrogen storage in renewable microgrids with adaptive reliability thresholds and degradation awareness",
+    "journal": "International Journal of Hydrogen Energy",
+    "topics": [
+      "bess"
+    ],
+    "source_url": "https://doi.org/10.1016/j.ijhydene.2026.158029",
+    "state": "awaiting_source_reading"
+  },
+  {
+    "doi": "10.1109/tnnls.2026.3700860",
+    "title": "MoADL-TLSTM: Multiobjective Automated Deep Learning-Based Transformer-LSTM for Load Forecasting",
+    "journal": "IEEE Transactions on Neural Networks and Learning Systems",
+    "topics": [
+      "load-forecasting"
+    ],
+    "source_url": "https://doi.org/10.1109/tnnls.2026.3700860",
+    "state": "awaiting_source_reading"
+  }
+]
