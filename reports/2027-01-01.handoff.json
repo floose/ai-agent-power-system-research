@@ -1,0 +1,52 @@
+[
+  {
+    "doi": "10.1016/j.apenergy.2026.128584",
+    "title": "A self-supervised constraint-embedded neural network for AC optimal power flow",
+    "journal": "Applied Energy",
+    "topics": [
+      "optimal-power-flow"
+    ],
+    "source_url": "https://doi.org/10.1016/j.apenergy.2026.128584",
+    "state": "awaiting_source_reading"
+  },
+  {
+    "doi": "10.1016/j.energy.2026.142835",
+    "title": "Semantic-mask-enhanced deep reinforcement learning for energy storage scheduling in virtual building-cluster microgrids with vehicle-to-building flexibility",
+    "journal": "Energy",
+    "topics": [
+      "bess"
+    ],
+    "source_url": "https://doi.org/10.1016/j.energy.2026.142835",
+    "state": "awaiting_source_reading"
+  },
+  {
+    "doi": "10.1016/j.est.2026.124344",
+    "title": "Optimization of energy storage sizing and scheduling for island microgrids based on multi-task deep reinforcement learning",
+    "journal": "Journal of Energy Storage",
+    "topics": [
+      "bess"
+    ],
+    "source_url": "https://doi.org/10.1016/j.est.2026.124344",
+    "state": "awaiting_source_reading"
+  },
+  {
+    "doi": "10.1016/j.est.2026.124380",
+    "title": "A cascaded PID-reinforcement learning-based virtual inertia control in microgrid load frequency control system using electric vehicle energy storage",
+    "journal": "Journal of Energy Storage",
+    "topics": [
+      "bess"
+    ],
+    "source_url": "https://doi.org/10.1016/j.est.2026.124380",
+    "state": "awaiting_source_reading"
+  },
+  {
+    "doi": "10.1016/j.segan.2026.102601",
+    "title": "Coordinated dispatch of energy storage systems in the active distribution network: A complementary reinforcement learning and optimization approach",
+    "journal": "Sustainable Energy, Grids and Networks",
+    "topics": [
+      "bess"
+    ],
+    "source_url": "https://doi.org/10.1016/j.segan.2026.102601",
+    "state": "awaiting_source_reading"
+  }
+]
