@@ -1,0 +1,87 @@
+{
+  "run_date": "2027-01-01",
+  "window": [
+    "2026-11-17",
+    "2027-01-01"
+  ],
+  "retrieval": "web-assisted; Python retrieval not executed",
+  "existing_output": "Open PRs 12 and 14 inspected; ten candidate DOI records reserved; historical validation fixtures excluded.",
+  "papers": [
+    {
+      "doi": "10.3390/math14244654",
+      "title": "Topology-Aware Graph Attention Surrogates for Non-Convex Optimal Power Flow in High-Order N-k Monte Carlo Reliability Assessment",
+      "journal": "Mathematics",
+      "online_first_date": "2026-12-16",
+      "issue_date": null,
+      "issue": "14(24), 4654",
+      "source_url": "https://www.mdpi.com/2227-7390/14/24/4654",
+      "source_version": "Publisher HTML version of record, original 16 December 2026",
+      "reading_status": "full_text_selected_methods_results_limitations_sections",
+      "evidence_locations": [
+        "4.5–4.6",
+        "5.1",
+        "6.3–6.4"
+      ],
+      "keywords": [
+        "PowerSystems",
+        "ArtificialIntelligence",
+        "GraphNeuralNetworks"
+      ],
+      "hashtags": [
+        "#PowerSystems",
+        "#ArtificialIntelligence",
+        "#GraphNeuralNetworks"
+      ],
+      "doi_validation": "Crossref REST checked matching DOI/title/journal/journal-article/online date; update-to absent",
+      "peer_review": "Published research article; publisher peer-review policy checked at https://www.mdpi.com/editorial_process",
+      "status_check": "Publisher version history and targeted correction/retraction search: no notice observed; not certification of validity.",
+      "scope_evidence": "Transmission power systems + graph neural networks + AC optimal power flow",
+      "limitations": [
+        "One training seed on 300-bus benchmark",
+        "Severe-case underestimation",
+        "No feasible dispatch output or field validation"
+      ],
+      "result": {
+        "metric": "MAE",
+        "unit": "MW",
+        "proposed": 80.5,
+        "baseline": 126.6,
+        "baseline_method": "fully connected neural network",
+        "conditions": "Unseen IEEE 300-bus storm topologies",
+        "evidence": "Section 5.1"
+      }
+    }
+  ],
+  "screening_audit": [
+    {
+      "source": "10.1016/j.epsr.2026.114634",
+      "decision": "pending",
+      "reason": "Primary reading and online date not established"
+    },
+    {
+      "source": "10.1016/j.apenergy.2026.128393",
+      "decision": "pending",
+      "reason": "Issue month does not establish online recency"
+    },
+    {
+      "source": "S2352484726007250",
+      "decision": "pending",
+      "reason": "DLR forecasting candidate; exact online date not verified"
+    },
+    {
+      "source": "S2590123026041216",
+      "decision": "excluded",
+      "reason": "Physical thermal/GIS method; learning evidence absent"
+    }
+  ],
+  "checks": {
+    "unit_tests": "15 passed",
+    "compile": "passed"
+  },
+  "dashboard_readiness": {
+    "distinct_editions": 4,
+    "distinct_reported_dois": 6,
+    "ready": false,
+    "reason": "Thresholds not met"
+  }
+}
